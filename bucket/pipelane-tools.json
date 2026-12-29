@@ -1,13 +1,13 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Parallel cat, grep and statistics for plain and gzip logs",
     "homepage": "https://github.com/kanutocd/pipelane-tools",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kanutocd/pipelane-tools/releases/download/v0.6.0/pipelane-tools-v0.6.0-x86_64-pc-windows-msvc.zip",
-            "hash": "fc6a0e4616f22b07f4693270ad4d87bf5410d114a86e8d53f5d94d535ad42287",
-            "extract_dir": "pipelane-tools-v0.6.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/kanutocd/pipelane-tools/releases/download/v0.7.0/pipelane-tools-v0.7.0-x86_64-pc-windows-msvc.zip",
+            "hash": "e82323beb0f84b8a333c6b16eab79035485c19023a4e299b5fe56a7dcec337e0",
+            "extract_dir": "pipelane-tools-v0.7.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
